@@ -6,4 +6,4 @@ Homebrew cask for the Crosstown desktop app.
 brew install --cask crosstown-sh/tap/crosstown
 ```
 
-`Casks/crosstown.rb` is added from the first published release. Until then this tap has no cask.
+The cask installs the signed app from the [latest release](https://github.com/crosstown-sh/crosstown/releases/latest) and links `xt`.
